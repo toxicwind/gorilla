@@ -1,9 +1,9 @@
 /**
- * gorilla — Chaos Gorilla for the estate: wholesale NODE/CELL loss.
+ * gorilla — Chaos Gorilla for the Pens: wholesale NODE/CELL loss.
  *
  * Chaos Monkey kills individual targets; Gorilla takes down an entire cell
  * (availability zone analog) at once to prove the fleet survives losing a
- * whole box. The estate's cells are the pitchfork host groups — a node, a pen
+ * whole box. The Pens's cells are the pitchfork host groups — a node, a pen
  * cell, or a port-range service group.
  *
  * Pure decision function + topology model, same shape as simian: injectable

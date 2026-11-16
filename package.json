@@ -2,7 +2,7 @@
   "name": "@army/gorilla",
   "version": "0.1.0",
   "type": "module",
-  "description": "Chaos Gorilla for the estate — wholesale node/cell loss simulation (the fleet survives losing a whole box)",
+  "description": "Chaos Gorilla for the Pens — wholesale node/cell loss simulation (the fleet survives losing a whole box)",
   "bin": {
     "gorilla": "./bin/gorilla.ts"
   },
